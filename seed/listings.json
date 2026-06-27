@@ -1,0 +1,38 @@
+[
+  {
+    "_id": { "$oid": "665f000000000000000000b1" },
+    "title": "CSCI 2141 Textbook",
+    "description": "Intro to Database Systems, 7th edition. Barely used, no highlights.",
+    "price": 45,
+    "category": "books",
+    "condition": "like-new",
+    "status": "active",
+    "seller": { "$oid": "665f000000000000000000a1" },
+    "createdAt": { "$date": "2026-06-10T08:00:00Z" },
+    "updatedAt": { "$date": "2026-06-10T08:00:00Z" }
+  },
+  {
+    "_id": { "$oid": "665f000000000000000000b2" },
+    "title": "MacBook Air M1",
+    "description": "2021 MacBook Air, 8GB RAM, 256GB SSD. Excellent condition, charger included.",
+    "price": 750,
+    "category": "electronics",
+    "condition": "good",
+    "status": "active",
+    "seller": { "$oid": "665f000000000000000000a2" },
+    "createdAt": { "$date": "2026-06-11T09:30:00Z" },
+    "updatedAt": { "$date": "2026-06-11T09:30:00Z" }
+  },
+  {
+    "_id": { "$oid": "665f000000000000000000b3" },
+    "title": "Desk Lamp",
+    "description": "LED desk lamp with USB charging port. Great for dorm rooms.",
+    "price": 20,
+    "category": "furniture",
+    "condition": "good",
+    "status": "active",
+    "seller": { "$oid": "665f000000000000000000a1" },
+    "createdAt": { "$date": "2026-06-12T14:00:00Z" },
+    "updatedAt": { "$date": "2026-06-12T14:00:00Z" }
+  }
+]

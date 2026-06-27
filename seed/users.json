@@ -1,0 +1,26 @@
+[
+  {
+    "_id": { "$oid": "665f000000000000000000a1" },
+    "name": "John Doe",
+    "email": "john@dal.ca",
+    "password": "$2a$10$Nf6oXxSFW7JtiRTCj9cV0.PnMK0G2yMT8U8UKQjLQVWeTnvJVcBNu",
+    "createdAt": { "$date": "2026-06-01T10:00:00Z" },
+    "updatedAt": { "$date": "2026-06-01T10:00:00Z" }
+  },
+  {
+    "_id": { "$oid": "665f000000000000000000a2" },
+    "name": "Alice Smith",
+    "email": "alice@dal.ca",
+    "password": "$2a$10$Nf6oXxSFW7JtiRTCj9cV0.PnMK0G2yMT8U8UKQjLQVWeTnvJVcBNu",
+    "createdAt": { "$date": "2026-06-02T09:00:00Z" },
+    "updatedAt": { "$date": "2026-06-02T09:00:00Z" }
+  },
+  {
+    "_id": { "$oid": "665f000000000000000000a3" },
+    "name": "Bob Chen",
+    "email": "bob@dal.ca",
+    "password": "$2a$10$Nf6oXxSFW7JtiRTCj9cV0.PnMK0G2yMT8U8UKQjLQVWeTnvJVcBNu",
+    "createdAt": { "$date": "2026-06-03T11:00:00Z" },
+    "updatedAt": { "$date": "2026-06-03T11:00:00Z" }
+  }
+]

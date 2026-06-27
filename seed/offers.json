@@ -1,0 +1,22 @@
+[
+  {
+    "_id": { "$oid": "665f000000000000000000d1" },
+    "listing":    { "$oid": "665f000000000000000000b2" },
+    "buyer":      { "$oid": "665f000000000000000000a3" },
+    "offerPrice": 700,
+    "status": "pending",
+    "message": "Would you take $700? I can pay cash today.",
+    "createdAt": { "$date": "2026-06-13T10:20:00Z" },
+    "updatedAt": { "$date": "2026-06-13T10:20:00Z" }
+  },
+  {
+    "_id": { "$oid": "665f000000000000000000d2" },
+    "listing":    { "$oid": "665f000000000000000000b1" },
+    "buyer":      { "$oid": "665f000000000000000000a2" },
+    "offerPrice": 35,
+    "status": "declined",
+    "message": "Best I can do is $35.",
+    "createdAt": { "$date": "2026-06-12T16:00:00Z" },
+    "updatedAt": { "$date": "2026-06-12T16:30:00Z" }
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "_id": { "$oid": "665f000000000000000000c1" },
+    "listing":  { "$oid": "665f000000000000000000b2" },
+    "sender":   { "$oid": "665f000000000000000000a3" },
+    "receiver": { "$oid": "665f000000000000000000a2" },
+    "body": "Hi Alice, is the MacBook still available?",
+    "read": true,
+    "createdAt": { "$date": "2026-06-13T10:00:00Z" },
+    "updatedAt": { "$date": "2026-06-13T10:00:00Z" }
+  },
+  {
+    "_id": { "$oid": "665f000000000000000000c2" },
+    "listing":  { "$oid": "665f000000000000000000b2" },
+    "sender":   { "$oid": "665f000000000000000000a2" },
+    "receiver": { "$oid": "665f000000000000000000a3" },
+    "body": "Yes it is! Can meet on campus anytime this week.",
+    "read": false,
+    "createdAt": { "$date": "2026-06-13T10:15:00Z" },
+    "updatedAt": { "$date": "2026-06-13T10:15:00Z" }
+  }
+]
