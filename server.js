@@ -4,7 +4,7 @@ const dotenv = require("dotenv");
 const cors = require("cors");
 
 dotenv.config();
-// console.log("MONGO_URI =>", process.env.MONGO_URI);
+console.log("MONGO_URI =>", process.env.MONGO_URI);
 const authRoutes     = require("./routes/auth");
 const listingRoutes  = require("./routes/listings");
 const messageRoutes  = require("./routes/messages");
