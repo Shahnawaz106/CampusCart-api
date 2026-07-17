@@ -58,9 +58,11 @@ router.get("/", async (req, res) => {
       ];
     }
 
-    const listings = await Listing.find(filter)
-      .populate("seller", "name email")
-      .sort({ createdAt: -1 });
+const listings = await Listing.find(filter)
+  .select("title price category condition status seller createdAt")
+  .populate("seller", "name")
+  .sort({ createdAt: -1 })
+  .lean();
 
     res.json(listings);
   } catch (e) {
@@ -72,7 +74,9 @@ router.get("/", async (req, res) => {
 // Get a single listing by ID.
 router.get("/:id", async (req, res) => {
   try {
-    const listing = await Listing.findById(req.params.id).populate("seller", "name email");
+    const listing = await Listing.findById(req.params.id)
+    .populate("seller", "name email")
+    .lean();
     if (!listing) return res.status(404).json({ message: "Listing not found." });
     res.json(listing);
   } catch (e) {
@@ -134,7 +138,9 @@ router.delete("/:id", auth, async (req, res) => {
 // Get all listings created by the authenticated user.
 router.get("/user/me", auth, async (req, res) => {
   try {
-    const listings = await Listing.find({ seller: req.user.id }).sort({ createdAt: -1 });
+    const listings = await Listing.find({ seller: req.user.id })
+    .sort({ createdAt: -1 })
+    .lean();
     res.json(listings);
   } catch (e) {
     res.status(500).json({ error: e.message });

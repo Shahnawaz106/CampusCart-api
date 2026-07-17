@@ -25,5 +25,15 @@ const listingSchema = new mongoose.Schema(
   },
   { timestamps: true }
 );
+// Performance indexes
+listingSchema.index({ status: 1 });
+listingSchema.index({ category: 1 });
+listingSchema.index({ createdAt: -1 });
+
+// Text index for search
+listingSchema.index({
+  title: "text",
+  description: "text"
+});
 
 module.exports = mongoose.model("Listing", listingSchema);
